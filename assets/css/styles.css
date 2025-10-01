@@ -2,7 +2,6 @@ body{
     background-color:#0D1B2A;
     overflow-x: hidden;
 }
-
 .navbar{
     display: flex;
     position: fixed;
@@ -157,7 +156,7 @@ span{
     align-items: center;
     font-family: "Urbanist", sans-serif;
     font-size: 3.5vh;
-    justify-content: flex-end;
+    justify-content: center;
 }
 .contacts img{
     height: 3.5vh;
@@ -261,4 +260,175 @@ h2{
 .vol1{
     padding: 5vw;
     padding-top: 0;
+}
+/* ----------- Large Screens (Desktops > 1200px) ----------- */
+@media (min-width: 1200px) {
+    .title-page {
+        flex-direction: row;
+        text-align: left;
+    }
+    .card-container {
+        flex-direction: row;
+        height: 85vh;
+    }
+}
+
+/* ----------- Medium Screens (Tablets Landscape & Small Laptops) ----------- */
+@media (max-width: 1199px) and (min-width: 992px) {
+    .title-page {
+        flex-direction: row;
+        text-align: left;
+        padding: 5vh;
+    }
+    .card-container {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 2vw;
+        height: auto;
+    }
+    .card {
+        width: 30vw;
+        height: auto;
+    }
+}
+
+/* ----------- Tablets Portrait (768px – 991px) ----------- */
+@media (max-width: 991px) {
+    .title-page {
+        flex-direction: column;
+        text-align: center;
+        height: auto;
+        padding: 3vh;
+    }
+    .Me {
+        width: 45vw;
+        margin: 2vh auto;
+    }
+    .titletext {
+        margin: 2vh auto;
+    }
+    .aboutt {
+        flex-direction: column;
+        text-align: center;
+    }
+    .abouttext {
+        max-width: 80%;
+        margin-top: 3vh;
+    }
+    .gridcontainer {
+        display: none;
+    }
+    .clglogo {
+        width: 20vw;
+        height: auto;
+        margin: 2vh auto;
+    }
+    .edu {
+        flex-direction: column;
+        height: auto;
+        text-align: center;
+    }
+    .card-container {
+        flex-direction: column;
+        align-items: center;
+        gap: 5vh;
+        height: auto;
+    }
+    .card {
+        width: 60vw;
+        height: auto;
+    }
+}
+
+/* ----------- Large Phones (576px – 767px) ----------- */
+@media (max-width: 767px) {
+    .navbar {
+        display: none;
+    }
+    h2 {
+        font-size: 6vh;
+    }
+    .title-page {
+        padding: 3vh;
+        height: auto;
+    }
+    .Me {
+        width: 60vw;
+    }
+    .aboutt {
+        flex-direction: column;
+    }
+    .abouttext {
+        margin: 0;
+        padding: 0;
+    }
+    .gridcontainer {
+        display: none;
+    }
+    .about-me {
+        height: auto;
+        margin: 0;
+        padding: 0;
+    }
+    .clglogo {
+        display: none;
+    }
+    .card {
+        width: 80vw;
+    }
+    #exp img {
+        display: none;
+    }
+    .edutext {
+        margin: 0;
+        align-self: center;
+        padding: 5vh;
+        padding-left: 9vh;
+    }
+    .edu {
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        height: auto;
+    }
+    .contactbar {
+        width: 95%;
+        margin: 2vh auto;
+    }
+}
+
+/* ----------- Small Phones (<576px) ----------- */
+@media (max-width: 575px) {
+    .title-page {
+        height: auto;
+        flex-direction: column;
+    }
+    .Me {
+        width: 80vw;
+    }
+    .about-me {
+        height: auto;
+        padding: 2vh;
+    }
+    .abouttext {
+        font-size: 2.5vh;
+    }
+    .edutext {
+        padding: 2vh;
+        margin: 0;
+    }
+    .edu {
+        flex-direction: column;
+        height: auto;
+    }
+    .card {
+        width: 90vw;
+    }
+    .projects {
+        height: auto;
+    }
+    .contactbar {
+        width: 100%;
+        border-radius: 0;
+    }
 }
