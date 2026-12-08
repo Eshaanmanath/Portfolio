@@ -3,43 +3,152 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Eshaan Abdulkalam</title>
+    <title>Eshaan Abdulkalam · UI/UX Designer &amp; Front-End Developer</title>
+    <meta name="description" content="Portfolio of Eshaan Abdulkalam, a UI/UX designer and front-end developer studying Computer Science and Engineering at Model Engineering College, Thrikkakara.">
+    <meta name="theme-color" content="#1e1e1c">
+    <link rel="icon" type="image/svg+xml" href="./assets/art/favicon.svg">
+    <link rel="icon" type="image/png" href="./assets/art/favicon.png">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Urbanist:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
-    <link href="https://fonts.googleapis.com/css2?family=Passion+One:wght@400;700;900&display=swap" rel="stylesheet">
-    <link href="https://fonts.googleapis.com/css2?family=Quantico:ital,wght@0,400;0,700;1,400;1,700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;600;700&family=Oswald:wght@200;300;400;500&family=Playfair+Display:ital,wght@1,500;1,900&family=Press+Start+2P&family=Syne:wght@700;800&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="./assets/css/styles.css">
+    <script>document.documentElement.classList.add('js');</script>
 </head>
 <body>
-    <div class="main-container">
-        <div class="navbar">
-                <a href="#title"><span>EA{}</span></a>
-                <a href="#title">Home</a>
-                <a href="#about">About</a>
-                <a href="#Education">Education</a>
-                <a href="#project">Projects</a>
-                <a href="#exp">Experience</a>
-                <a href="https://drive.google.com/file/d/1EgE6rtIXEw-UzsA30cvN3614LwiZYSqm/view?usp=sharing" target="_blank"><button type="button">Resume</button></a>
-        </div>
-        <div class="title-page" id="title">
-            <div class="titletext"><h1>Hello.</h1>
-            <h3>I'm <span>Eshaan Abdulkalam</span>. <br> UI/UX Designer & Front-End Developer. <br>Always learning.</h3></div>
-            <img src="./assets/img/Profile.jpeg" alt="My photo" class="Me">
-        </div>
-        <div class="about-me" id="about">
-            <h2>About Me</h2>
-            <div class="aboutt">
-                <div class="gridcontainer">
-                    <img src="./assets/img/html5.png" class="grideg g0">
-                    <img src="./assets/img/css3.png" class="grideg g1">
-                    <img src="./assets/img/bootstrap.png" class="grideg g2">
-                    <img src="./assets/img/tailwind.png" class="grideg g3">
-                    <img src="./assets/img/figma.png" class="grideg g4">
+    <!-- "Diffusion": blur a shape, then dither its edge with noise so it breaks up into grain -->
+    <svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+        <filter id="diffuse-sand" x="-60%" y="-60%" width="220%" height="220%" color-interpolation-filters="sRGB">
+            <feGaussianBlur in="SourceAlpha" stdDeviation="40" result="blur"/>
+            <feTurbulence type="fractalNoise" baseFrequency="0.8" numOctaves="2" seed="11" result="noise"/>
+            <feColorMatrix in="noise" type="matrix" values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  1.6 0 0 0 -0.2" result="noiseAlpha"/>
+            <feComposite in="blur" in2="noiseAlpha" operator="arithmetic" k1="0" k2="1" k3="-1" k4="0" result="diff"/>
+            <feComponentTransfer in="diff" result="mask"><feFuncA type="linear" slope="14" intercept="0"/></feComponentTransfer>
+            <feFlood flood-color="#d8cbb3" result="color"/>
+            <feComposite in="color" in2="mask" operator="in"/>
+        </filter>
+        <filter id="diffuse-rose" x="-60%" y="-60%" width="220%" height="220%" color-interpolation-filters="sRGB">
+            <feGaussianBlur in="SourceAlpha" stdDeviation="40" result="blur"/>
+            <feTurbulence type="fractalNoise" baseFrequency="0.8" numOctaves="2" seed="5" result="noise"/>
+            <feColorMatrix in="noise" type="matrix" values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  1.6 0 0 0 -0.2" result="noiseAlpha"/>
+            <feComposite in="blur" in2="noiseAlpha" operator="arithmetic" k1="0" k2="1" k3="-1" k4="0" result="diff"/>
+            <feComponentTransfer in="diff" result="mask"><feFuncA type="linear" slope="14" intercept="0"/></feComponentTransfer>
+            <feFlood flood-color="#f2c4d0" result="color"/>
+            <feComposite in="color" in2="mask" operator="in"/>
+        </filter>
+        <filter id="diffuse-sand-sm" x="-60%" y="-60%" width="220%" height="220%" color-interpolation-filters="sRGB">
+            <feGaussianBlur in="SourceAlpha" stdDeviation="22" result="blur"/>
+            <feTurbulence type="fractalNoise" baseFrequency="0.8" numOctaves="2" seed="3" result="noise"/>
+            <feColorMatrix in="noise" type="matrix" values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  1.6 0 0 0 -0.2" result="noiseAlpha"/>
+            <feComposite in="blur" in2="noiseAlpha" operator="arithmetic" k1="0" k2="1" k3="-1" k4="0" result="diff"/>
+            <feComponentTransfer in="diff" result="mask"><feFuncA type="linear" slope="14" intercept="0"/></feComponentTransfer>
+            <feFlood flood-color="#d8cbb3" result="color"/>
+            <feComposite in="color" in2="mask" operator="in"/>
+        </filter>
+        <filter id="diffuse-rose-sm" x="-60%" y="-60%" width="220%" height="220%" color-interpolation-filters="sRGB">
+            <feGaussianBlur in="SourceAlpha" stdDeviation="24" result="blur"/>
+            <feTurbulence type="fractalNoise" baseFrequency="0.8" numOctaves="2" seed="9" result="noise"/>
+            <feColorMatrix in="noise" type="matrix" values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  1.6 0 0 0 -0.2" result="noiseAlpha"/>
+            <feComposite in="blur" in2="noiseAlpha" operator="arithmetic" k1="0" k2="1" k3="-1" k4="0" result="diff"/>
+            <feComponentTransfer in="diff" result="mask"><feFuncA type="linear" slope="14" intercept="0"/></feComponentTransfer>
+            <feFlood flood-color="#f2c4d0" result="color"/>
+            <feComposite in="color" in2="mask" operator="in"/>
+        </filter>
+    </svg>
+
+    <div class="xp" aria-hidden="true"><i></i></div>
+
+    <header class="nav">
+        <a class="nav-tile" href="#top" aria-label="Back to top"><span>EA{}</span></a>
+        <nav class="nav-links" aria-label="Sections">
+            <a href="#top" data-link="top">Home</a>
+            <a href="#about" data-link="about">About</a>
+            <a href="#education" data-link="education">Education</a>
+            <a href="#projects" data-link="projects">Projects</a>
+            <a href="#experience" data-link="experience">Experience</a>
+            <a href="#contact" data-link="contact">Contact</a>
+        </nav>
+        <a class="btn btn-ghost nav-resume" href="https://drive.google.com/file/d/1EgE6rtIXEw-UzsA30cvN3614LwiZYSqm/view?usp=sharing" target="_blank" rel="noopener noreferrer">Resume</a>
+    </header>
+
+    <main>
+        <!-- ============================ HERO ============================ -->
+        <section class="hero" id="top">
+            <div class="hero-copy">
+                <p class="tag">Portfolio</p>
+                <h1>
+                    <span class="hello">Hello.</span>
+                    <span class="name"><span class="im">I'm</span> Eshaan<br>Abdulkalam</span>
+                </h1>
+                <p class="role"><span class="type">UI/UX Designer &amp; Front-End Developer</span></p>
+                <p class="learn">Always learning.</p>
+                <div class="cta">
+                    <a class="btn btn-solid" href="#projects">See my work</a>
+                    <a class="btn btn-ghost" href="mailto:eshaanmanath@gmail.com">Say hi</a>
                 </div>
-                <div class="abouttext">
-                    <p>Front-End Developer & UI/UX Designer<br>Third-year engineering student at Model Engineering College, Thrikkakara. <br> Passionate about building intuitive interfaces and engaging digital experiences.</p>
-                    <ul>
+            </div>
+
+            <div class="hero-art" aria-hidden="false">
+                <div class="frame" data-tilt>
+                    <img class="portrait" src="./assets/art/profile-dither.png" width="140" height="220" alt="Eshaan speaking into a microphone at a college event, shown as a four-tone sand and charcoal dither">
+                    <span class="frame-tag">P1 · EA</span>
+                </div>
+
+                <div class="desk">
+                    <img class="laptop" src="./assets/art/laptop.svg" alt="" aria-hidden="true">
+                    <img class="caret-block" src="./assets/art/cursor-block.svg" alt="" aria-hidden="true">
+                    <img class="pointer" src="./assets/art/arrow.svg" alt="" aria-hidden="true">
+                </div>
+
+                <div class="cup">
+                    <img class="steam s1" src="./assets/art/steam.svg" alt="" aria-hidden="true">
+                    <img class="steam s2" src="./assets/art/steam.svg" alt="" aria-hidden="true">
+                    <img class="steam s3" src="./assets/art/steam.svg" alt="" aria-hidden="true">
+                    <img class="mug" src="./assets/art/mug.svg" alt="" aria-hidden="true">
+                </div>
+
+                <img class="spark sp1" src="./assets/art/sparkle-sand.svg" alt="" aria-hidden="true">
+                <img class="spark sp2" src="./assets/art/sparkle-pink.svg" alt="" aria-hidden="true">
+                <img class="spark sp3" src="./assets/art/sparkle-lavender.svg" alt="" aria-hidden="true">
+                <img class="spark sp4" src="./assets/art/sparkle-pink.svg" alt="" aria-hidden="true">
+                <img class="heart h1" src="./assets/art/heart.svg" alt="" aria-hidden="true">
+                <img class="heart h2" src="./assets/art/heart.svg" alt="" aria-hidden="true">
+            </div>
+
+            <a class="scroll-hint" href="#about" aria-label="Scroll to About">scroll</a>
+        </section>
+
+        <div class="ticker" aria-hidden="true">
+            <div class="ticker-track">
+                <ul>
+                    <li>HTML</li><li class="dot"></li><li>CSS</li><li class="dot"></li><li>Bootstrap</li><li class="dot"></li><li>Tailwind CSS</li><li class="dot"></li><li>Figma</li><li class="dot"></li><li>UI Design</li><li class="dot"></li><li>UX Research</li><li class="dot"></li><li>Front-End</li><li class="dot"></li>
+                </ul>
+                <ul>
+                    <li>HTML</li><li class="dot"></li><li>CSS</li><li class="dot"></li><li>Bootstrap</li><li class="dot"></li><li>Tailwind CSS</li><li class="dot"></li><li>Figma</li><li class="dot"></li><li>UI Design</li><li class="dot"></li><li>UX Research</li><li class="dot"></li><li>Front-End</li><li class="dot"></li>
+                </ul>
+            </div>
+        </div>
+
+        <!-- ============================ ABOUT ============================ -->
+        <section class="section about" id="about">
+            <div class="head reveal">
+                <p class="tag">01</p>
+                <h2>About me</h2>
+            </div>
+
+            <div class="about-grid">
+                <div class="skills" aria-label="Tools I use">
+                    <figure class="skill k0 reveal" style="--d:0ms"><img src="./assets/art/html5-px.png" alt="HTML5" width="30" height="30"><figcaption>HTML</figcaption></figure>
+                    <figure class="skill k1 reveal" style="--d:90ms"><img src="./assets/art/css3-px.png" alt="CSS3" width="30" height="30"><figcaption>CSS</figcaption></figure>
+                    <figure class="skill k2 reveal" style="--d:180ms"><img src="./assets/art/bootstrap-px.png" alt="Bootstrap" width="30" height="30"><figcaption>Bootstrap</figcaption></figure>
+                    <figure class="skill k3 reveal" style="--d:270ms"><img src="./assets/art/tailwind-px.png" alt="Tailwind CSS" width="30" height="30"><figcaption>Tailwind</figcaption></figure>
+                    <figure class="skill k4 reveal" style="--d:360ms"><img src="./assets/art/figma.svg" alt="Figma" width="12" height="18"><figcaption>Figma</figcaption></figure>
+                </div>
+
+                <div class="about-text reveal">
+                    <p class="lead">Front-End Developer &amp; UI/UX Designer</p>
+                    <p>Third-year engineering student at Model Engineering College, Thrikkakara.</p>
+                    <p class="quote">Passionate about building intuitive interfaces and engaging digital experiences.</p>
+                    <ul class="chips" aria-label="Skills">
                         <li>HTML</li>
                         <li>CSS</li>
                         <li>Bootstrap</li>
@@ -48,75 +157,145 @@
                     </ul>
                 </div>
             </div>
-        </div>
-        <div class="educontainer">
-            <h2>Education</h2>
-            <div class="edu" id="Education">
-                <div class="edutext"><h4>Govt. Model Engineering College, Thrikkakara: 2023 - 2027</h4>
-                    <p>Bachelor of Technology in Computer Science and Engineering</p>
-                    <ul>
+        </section>
+
+        <!-- =========================== EDUCATION =========================== -->
+        <section class="section education" id="education">
+            <div class="head reveal">
+                <p class="tag">02</p>
+                <h2>Education</h2>
+            </div>
+
+            <article class="panel edu reveal">
+                <div class="edu-crest">
+                    <img class="crest" src="./assets/art/college-px.png" width="96" height="99" alt="Crest of Govt. Model Engineering College">
+                    <img class="cap" src="./assets/art/cap.svg" alt="" aria-hidden="true">
+                </div>
+                <div class="edu-body">
+                    <p class="years">2023 – 2027</p>
+                    <h3>Govt. Model Engineering College, Thrikkakara</h3>
+                    <p class="degree">Bachelor of Technology in Computer Science and Engineering</p>
+                    <ul class="bullets">
                         <li>Studied core subjects like Data Structures, DBMS, Networking, Security, etc.</li>
                         <li>Implemented several projects based on what I've learnt under my Computer Science and Engineering course.</li>
                         <li>Volunteered for the college clubs to organize various events.</li>
                     </ul>
                 </div>
-                <img src="./assets/img/Clg Logo.png" alt="" class="clglogo">
+            </article>
+        </section>
+
+        <!-- ============================ PROJECTS ============================ -->
+        <section class="section projects" id="projects">
+            <div class="head reveal">
+                <p class="tag">03</p>
+                <h2>Projects</h2>
             </div>
-        </div>
-        <div class="projects" id="project">
-            <h2>Projects</h2>
-            <div class="card-container">
-                <div class="card c1">
-                    <img src="./assets/img/kanbanify.png" alt="">
+
+            <div class="cards">
+                <article class="panel card reveal" style="--d:0ms">
+                    <div class="card-top"><span class="lvl">LVL 01</span><img src="./assets/art/cartridge.svg" alt="" aria-hidden="true"></div>
+                    <div class="thumb">
+                        <img class="thumb-px" src="./assets/art/kanbanify-px.png" alt="" aria-hidden="true">
+                        <img class="thumb-full" src="./assets/img/kanbanify.png" alt="Kanbanify login screen" loading="lazy">
+                    </div>
+                    <h3>Kanbanify</h3>
                     <p>Kanbanify is a powerful and intuitive project management tool designed to help teams and individuals streamline their workflows, collaborate effectively, and manage multiple projects seamlessly.</p>
-                    <a href="https://github.com/Eshaanmanath/Kanbanify" target="_blank"><p class="more">Read More...</p></a>
-                </div>
-                <div class="card c2">
-                    <img src="./assets/img/eduhub.png" alt="">
-                    <p class="content">EduHub is a one stop solution for students to interact with each other in a shared learning environment. It is also equipped with  the essential tools required to track your own progress.</p>
-                    <a href="https://github.com/Eshaanmanath/EduHub" target="_blank"><p class="more">Read More...</p></a>
-                </div>
-                <div class="card c3">
-                    <img src="./assets/img/secretus.png" alt="">
-                    <p class="content">SecretUS is a secure and reliable password manager designed to store and manage your passwords using robust encryption techniques to ensure the safety of your sensitive information. </p>
-                    <a href="https://github.com/Eshaanmanath/SecretUS" target="_blank"><p class="more">Read More...</p></a>
-                </div>
+                    <a class="more" href="https://github.com/Eshaanmanath/Kanbanify" target="_blank" rel="noopener noreferrer">Read more<span class="sr"> about Kanbanify on GitHub</span><i aria-hidden="true"></i></a>
+                </article>
+
+                <article class="panel card reveal" style="--d:120ms">
+                    <div class="card-top"><span class="lvl">LVL 02</span><img src="./assets/art/cartridge.svg" alt="" aria-hidden="true"></div>
+                    <div class="thumb">
+                        <img class="thumb-px" src="./assets/art/eduhub-px.png" alt="" aria-hidden="true">
+                        <img class="thumb-full" src="./assets/img/eduhub.png" alt="EduHub dashboard with progress charts" loading="lazy">
+                    </div>
+                    <h3>EduHub</h3>
+                    <p>EduHub is a one stop solution for students to interact with each other in a shared learning environment. It is also equipped with the essential tools required to track your own progress.</p>
+                    <a class="more" href="https://github.com/Eshaanmanath/EduHub" target="_blank" rel="noopener noreferrer">Read more<span class="sr"> about EduHub on GitHub</span><i aria-hidden="true"></i></a>
+                </article>
+
+                <article class="panel card reveal" style="--d:240ms">
+                    <div class="card-top"><span class="lvl">LVL 03</span><img src="./assets/art/cartridge.svg" alt="" aria-hidden="true"></div>
+                    <div class="thumb">
+                        <img class="thumb-px" src="./assets/art/secretus-px.png" alt="" aria-hidden="true">
+                        <img class="thumb-full" src="./assets/img/secretus.png" alt="SecretUS password manager interface" loading="lazy">
+                    </div>
+                    <h3>SecretUS</h3>
+                    <p>SecretUS is a secure and reliable password manager designed to store and manage your passwords using robust encryption techniques to ensure the safety of your sensitive information.</p>
+                    <a class="more" href="https://github.com/Eshaanmanath/SecretUS" target="_blank" rel="noopener noreferrer">Read more<span class="sr"> about SecretUS on GitHub</span><i aria-hidden="true"></i></a>
+                </article>
             </div>
+        </section>
+
+        <!-- =========================== EXPERIENCE =========================== -->
+        <section class="section experience" id="experience">
+            <div class="head reveal">
+                <p class="tag">04</p>
+                <h2>Experience</h2>
+            </div>
+
+            <div class="timeline">
+                <article class="job reveal">
+                    <span class="node"><img src="./assets/art/briefcase.svg" alt="" aria-hidden="true"></span>
+                    <div class="panel job-body">
+                        <div class="job-text">
+                            <p class="kind">Internship</p>
+                            <h3>Data Analytics Internship</h3>
+                            <p class="org">IBM SkillsBuild</p>
+                            <ul class="bullets">
+                                <li>Learned advanced technical skills in data analytics: data analysis, data manipulation for usability, introductory statistics, the data analysis process, data set preparation, and data visualizations for storytelling.</li>
+                                <li>Developed workplace and career management skills and industry knowledge.</li>
+                            </ul>
+                        </div>
+                        <img class="logo" src="./assets/art/IBM_logo-px.png" width="120" height="45" alt="IBM">
+                    </div>
+                </article>
+
+                <article class="job reveal">
+                    <span class="node"><img src="./assets/art/heart.svg" alt="" aria-hidden="true"></span>
+                    <div class="panel job-body">
+                        <div class="job-text">
+                            <p class="kind">Volunteership</p>
+                            <h3>Outreach Lead</h3>
+                            <p class="org">TinkerHub MEC</p>
+                            <ul class="bullets">
+                                <li>Was a key part in effectively conducting and managing the various different programs held on campus by TinkerHub MEC.</li>
+                                <li>Greatly contributed to the successful organisation and completion of TinkHack 2.0, Kerala's largest Gen AI Hackathon.</li>
+                            </ul>
+                        </div>
+                        <img class="logo" src="./assets/art/TinkerHub-px.png" width="150" height="33" alt="TinkerHub MEC">
+                    </div>
+                </article>
+            </div>
+        </section>
+    </main>
+
+    <!-- ============================ CONTACT ============================ -->
+    <footer class="contact" id="contact">
+        <div class="contact-inner">
+            <p class="tag reveal">05</p>
+            <h2 class="talk reveal">Let's <em>talk.</em></h2>
+            <a class="mail reveal" href="mailto:eshaanmanath@gmail.com">eshaanmanath@gmail.com</a>
+
+            <ul class="socials reveal" aria-label="Find me online">
+                <li><a href="https://github.com/Eshaanmanath" target="_blank" rel="noopener noreferrer" aria-label="GitHub"><img src="./assets/art/github-px.png" width="24" height="24" alt=""></a></li>
+                <li><a href="http://linkedin.com/in/eshaan-abdulkalam" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><img src="./assets/art/linkedin-px.png" width="22" height="22" alt=""></a></li>
+                <li><a href="mailto:eshaanmanath@gmail.com" aria-label="Email"><img src="./assets/art/mail-px.png" width="22" height="22" alt=""></a></li>
+                <li><a href="https://www.instagram.com/eshaanmanath/" target="_blank" rel="noopener noreferrer" aria-label="Instagram"><img src="./assets/art/insta-px.png" width="22" height="22" alt=""></a></li>
+            </ul>
+
+            <p class="sign">Eshaan Abdulkalam</p>
         </div>
-        <div id="exp">
-            <h2>Experience</h2>
-            <div class="intern">
-                <div class="interntext">
-                    <h4>Internship:</h4>
-                    Data Analytics Internship - IBM SkillsBuild
-                    <ul>
-                        <li><p>Learned advanced technical skills in data analytics: data analysis, data manipulation for usability, introductory statistics, the data analysis process, data set preparation, and data visualizations for storytelling.</p></li>
-                        <li><p>Developed workplace and career management skills and industry knowledge</p></li>
-                    </ul>
-                </div>
-                <img src="./assets/img/IBM_logo.png" alt="">
-            </div>
-            <div class="Volunteer">
-                <div class="vol1">
-                    <h4>Volunteership:</h4>
-                    <p>Outreach Lead - TinkerHub MEC</p>
-                    <ul>
-                        <li><p>Was a key part in effectively conducting and managing the various different programs held on campus by TinkerHub MEC.</p></li>
-                        <li><p>Greatly contributed to the succesful organisation and completion of TinkHack 2.0, Kerala's largest Gen AI Hackathon.</p></li>
-                    </ul>
-                </div>
-                <img src="./assets/img/TinkerHub.png" alt="">
-            </div>
+
+        <div class="land" aria-hidden="true">
+            <img class="spark sp5" src="./assets/art/sparkle-sand.svg" alt="">
+            <img class="spark sp6" src="./assets/art/sparkle-pink.svg" alt="">
+            <div class="dunes back"></div>
+            <div class="walker"><span></span></div>
+            <div class="dunes front"></div>
         </div>
-        <div class="contacts" id="contact">
-            <div class="contactbar">
-                <h4>Eshaan Abdulkalam</h4>
-                <a href="https://github.com/Eshaanmanath" target="_blank"><img src="./assets/img/github.png" alt=""></a>
-                <a href="http://linkedin.com/in/eshaan-abdulkalam" target="_blank" rel="noopener noreferrer"><img src="./assets/img/linkedin.png" alt=""></a>
-                <a href="mailto:eshaanmanath@gmail.com"><img src="./assets/img/mail.png" class="maill"></a>
-                <a href="https://www.instagram.com/eshaanmanath/" target="_blank" rel="noopener noreferrer"><img src="./assets/img/insta.png" alt=""></a>
-            </div>
-        </div>
-    </div>
+    </footer>
+
+    <script src="./assets/js/main.js"></script>
 </body>
 </html>
