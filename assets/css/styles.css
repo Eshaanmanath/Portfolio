@@ -74,6 +74,14 @@ h1, h2, h3, p, figure {
   margin: 0;
 }
 
+h2, h3 {
+  overflow-wrap: break-word;
+}
+
+.hero-art, .about-text, .edu-body, .job-text, .card {
+  min-width: 0;
+}
+
 ::selection {
   background: rgba(242, 196, 208, 0.4);
   color: var(--cream);
@@ -227,6 +235,42 @@ body::after {
   color: var(--sand);
 }
 
+.nav-toggle,
+.nav-menu-resume {
+  display: none;
+}
+
+.nav-toggle {
+  position: relative;
+  width: 44px;
+  height: 40px;
+  padding: 0;
+  border: 1.5px solid var(--line-strong);
+  border-radius: 999px;
+  background: transparent;
+  color: var(--sand);
+}
+
+.bars,
+.bars::before,
+.bars::after {
+  position: absolute;
+  left: 50%;
+  width: 16px;
+  height: 2px;
+  margin-left: -8px;
+  background: currentColor;
+  transition: transform 0.2s ease, opacity 0.2s ease;
+}
+
+.bars { top: 50%; margin-top: -1px; }
+.bars::before { content: ""; top: -6px; margin-left: 0; left: 0; }
+.bars::after { content: ""; top: 6px; margin-left: 0; left: 0; }
+
+.nav-toggle[aria-expanded="true"] .bars { background: transparent; }
+.nav-toggle[aria-expanded="true"] .bars::before { transform: translateY(6px) rotate(45deg); }
+.nav-toggle[aria-expanded="true"] .bars::after { transform: translateY(-6px) rotate(-45deg); }
+
 /* ---------- buttons ---------- */
 .btn {
   display: inline-flex;
@@ -287,7 +331,7 @@ body::after {
 h2 {
   color: var(--text);
   font-family: var(--f-cond);
-  font-size: clamp(56px, 9vw, 128px);
+  font-size: clamp(44px, 9vw, 128px);
   font-weight: 300;
   line-height: 0.95;
   letter-spacing: 0.01em;
@@ -400,6 +444,11 @@ html.js .reveal.in {
   opacity: 0.26;
 }
 
+.hero-copy {
+  min-width: 0;
+  container-type: inline-size;
+}
+
 .hero h1 {
   display: flex;
   flex-direction: column;
@@ -409,7 +458,8 @@ html.js .reveal.in {
 .hello {
   color: var(--rose);
   font-family: var(--f-serif);
-  font-size: clamp(64px, 11vw, 156px);
+  font-size: clamp(56px, 11vw, 156px);
+  font-size: clamp(56px, 26cqw, 156px);
   font-style: italic;
   font-weight: 900;
   line-height: 0.95;
@@ -426,6 +476,13 @@ html.js .reveal.in {
   text-transform: uppercase;
 }
 
+/* only the narrowest phones need a smaller name so it doesn't clip */
+@media (max-width: 399px) {
+  .name {
+    font-size: 8.6vw;
+  }
+}
+
 .name .im {
   color: var(--sand);
   font-family: var(--f-cond);
@@ -440,6 +497,7 @@ html.js .reveal.in {
   color: var(--sand);
   font-family: var(--f-cond);
   font-size: clamp(15px, 1.6vw, 24px);
+  font-size: clamp(14px, 3.3cqw, 24px);
   font-weight: 300;
   letter-spacing: 0.2em;
   text-transform: uppercase;
@@ -459,12 +517,6 @@ html.js .reveal.in {
   background: var(--rose);
   vertical-align: -0.08em;
   animation: blink 0.9s steps(1, end) infinite;
-}
-
-@media (min-width: 961px) {
-  .type {
-    white-space: nowrap;
-  }
 }
 
 .learn {
@@ -1151,7 +1203,8 @@ html.js .reveal.in {
 }
 
 .talk {
-  font-size: clamp(64px, 13vw, 190px);
+  font-size: clamp(44px, 13.5vw, 190px);
+  overflow-wrap: anywhere;
 }
 
 .talk em {
@@ -1355,21 +1408,6 @@ html.js .reveal.in {
     font-size: 16px;
   }
 
-  .nav {
-    top: 12px;
-    gap: 4px;
-  }
-
-  .nav-links a {
-    padding: 8px 10px;
-    font-size: 14px;
-    letter-spacing: 0.08em;
-  }
-
-  .nav-resume {
-    display: none;
-  }
-
   .desk {
     --u: 6px;
     left: -10px;
@@ -1406,6 +1444,59 @@ html.js .reveal.in {
   .logo,
   .job:last-child .logo {
     width: 130px;
+  }
+}
+
+/* ---- nav becomes a menu button on tablets and phones ---- */
+@media (max-width: 900px) {
+  .nav {
+    top: 12px;
+    justify-content: space-between;
+    width: calc(100vw - 24px);
+    max-width: 520px;
+  }
+
+  .nav-resume {
+    display: none;
+  }
+
+  .nav-toggle {
+    display: block;
+  }
+
+  .nav-links {
+    position: absolute;
+    top: calc(100% + 10px);
+    left: 0;
+    right: 0;
+    display: none;
+    flex-direction: column;
+    gap: 2px;
+    padding: 10px;
+    overflow: visible;
+    border: 1.5px solid var(--line-strong);
+    border-radius: 26px;
+    background: #1e1e1c;
+    box-shadow: 0 24px 60px rgba(0, 0, 0, 0.55);
+  }
+
+  .nav.open .nav-links {
+    display: flex;
+    animation: rise 0.35s cubic-bezier(0.2, 0.7, 0.2, 1);
+  }
+
+  .nav-links a {
+    padding: 14px 18px;
+    font-size: 20px;
+    letter-spacing: 0.14em;
+  }
+
+  .nav-menu-resume {
+    display: block;
+    margin-top: 6px;
+    border: 1.5px solid var(--sand);
+    text-align: center;
+    color: var(--sand);
   }
 }
 
